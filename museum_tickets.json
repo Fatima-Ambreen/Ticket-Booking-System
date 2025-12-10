@@ -1,0 +1,37 @@
+[
+    {
+        "type": "museum",
+        "section": "Telescope Section",
+        "price": 1000,
+        "availability": "available",
+        "quantity": 5
+    },
+    {
+        "type": "museum",
+        "section": "Rocket Section",
+        "price": 1200,
+        "availability": "not available",
+        "quantity": 0
+    },
+    {
+        "type": "museum",
+        "section": "History Section",
+        "price": 800,
+        "availability": "available",
+        "quantity": 29
+    },
+    {
+        "type": "museum",
+        "section": "Art Section",
+        "price": 500,
+        "availability": "available",
+        "quantity": 63
+    },
+    {
+        "type": "museum",
+        "section": "Science Section",
+        "price": 700,
+        "availability": "available",
+        "quantity": 3
+    }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "type": "movie",
+    "movie_name": "Harry Potter",
+    "movie_time": "7:00 PM",
+    "availability": "available",
+    "quantity": 10
+  },
+  {
+    "type": "movie",
+    "movie_name": "Barbie",
+    "movie_time": "5:30 PM",
+    "availability": "available",
+    "quantity": 15
+  },
+  {
+    "type": "movie",
+    "movie_name": "The Batman",
+    "movie_time": "9:00 PM",
+    "availability": "available",
+    "quantity": 60
+  },
+  {
+    "type": "movie",
+    "movie_name": "Frozen 2",
+    "movie_time": "2:00 PM",
+    "availability": "available",
+    "quantity": 12
+  },
+  {
+    "type": "movie",
+    "movie_name": "Damsel",
+    "movie_time": "3:45 PM",
+    "availability": "available",
+    "quantity": 92
+  }
+]

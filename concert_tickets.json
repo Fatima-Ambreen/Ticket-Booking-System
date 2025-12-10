@@ -1,0 +1,37 @@
+[
+    {
+        "type": "concert",
+        "concert_location": "Lahore",
+        "singer_name": "Atif Aslam",
+        "availability": "available",
+        "quantity": 17
+    },
+    {
+        "type": "concert",
+        "concert_location": "Mumbai",
+        "singer_name": "Arijit Singh",
+        "availability": "available",
+        "quantity": 8
+    },
+    {
+        "type": "concert",
+        "concert_location": "Dubai",
+        "singer_name": "The Weeknd",
+        "availability": "available",
+        "quantity": 15
+    },
+    {
+        "type": "concert",
+        "concert_location": "Los Angeles",
+        "singer_name": "Taylor Swift",
+        "availability": "available",
+        "quantity": 7
+    },
+    {
+        "type": "concert",
+        "concert_location": "London",
+        "singer_name": "Ed Sheeran",
+        "availability": "available",
+        "quantity": 12
+    }
+]

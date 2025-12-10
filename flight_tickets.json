@@ -1,0 +1,37 @@
+[
+    {
+        "type": "flight",
+        "flight_destination": "New York",
+        "flight_time": "10:00",
+        "availability": "available",
+        "quantity": 8
+    },
+    {
+        "type": "flight",
+        "flight_destination": "Paris",
+        "flight_time": "12:00",
+        "availability": "not available",
+        "quantity": 0
+    },
+    {
+        "type": "flight",
+        "flight_destination": "London",
+        "flight_time": "14:00",
+        "availability": "available",
+        "quantity": 19
+    },
+    {
+        "type": "flight",
+        "flight_destination": "Tokyo",
+        "flight_time": "16:00",
+        "availability": "available",
+        "quantity": 9
+    },
+    {
+        "type": "flight",
+        "flight_destination": "Dubai",
+        "flight_time": "18:00",
+        "availability": "available",
+        "quantity": 11
+    }
+]
